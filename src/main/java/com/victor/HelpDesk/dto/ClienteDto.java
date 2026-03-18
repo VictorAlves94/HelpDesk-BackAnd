@@ -23,7 +23,7 @@ public class ClienteDto implements Serializable {
     protected Integer id;
 
     @NotNull(message = "O campo NOME é obrigatorio!")
-    @Schema(description = "Nome do técnico", example = "Carlos Silva")
+    @Schema(description = "Nome do cliente", example = "Carlos Silva")
     protected String nome;
 
     @NotNull(message = "O campo CPF é obrigatorio!")
@@ -31,7 +31,7 @@ public class ClienteDto implements Serializable {
     protected String cpf;
 
     @NotNull(message = "O campo E-MAIL é obrigatorio!")
-    @Schema(description = "Email", example = "tecnico@email.com")
+    @Schema(description = "Email", example = "cliente@email.com")
     protected String email;
 
     @NotNull(message = "O campo SENHA é obrigatorio!")
