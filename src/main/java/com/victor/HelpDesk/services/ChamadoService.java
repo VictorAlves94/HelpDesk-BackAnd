@@ -1,6 +1,6 @@
 package com.victor.HelpDesk.services;
 
-import com.victor.HelpDesk.dto.chamados.ChamadoCreateDto;
+import com.victor.HelpDesk.dto.chamados.ChamadoCriarDto;
 import com.victor.HelpDesk.entity.Chamado;
 import com.victor.HelpDesk.entity.Cliente;
 import com.victor.HelpDesk.entity.Tecnico;
@@ -42,7 +42,7 @@ public class ChamadoService {
         return chamadoRepository.findAll();
     }
 
-    public Chamado create(@Valid ChamadoCreateDto dto) {
+    public Chamado create(@Valid ChamadoCriarDto dto) {
         return chamadoRepository.save(createChamado(dto));
     }
 
@@ -54,7 +54,7 @@ public class ChamadoService {
         return chamadoRepository.save(chamado);
     }
 
-    private Chamado createChamado(ChamadoCreateDto dto) {
+    private Chamado createChamado(ChamadoCriarDto dto) {
 
         Tecnico tecnico = tecnicoService.findById(dto.getTecnico());
         Cliente cliente = clienteService.findById(dto.getCliente());

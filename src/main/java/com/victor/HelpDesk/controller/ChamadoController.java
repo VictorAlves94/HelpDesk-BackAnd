@@ -1,6 +1,6 @@
 package com.victor.HelpDesk.controller;
 
-import com.victor.HelpDesk.dto.chamados.ChamadoCreateDto;
+import com.victor.HelpDesk.dto.chamados.ChamadoCriarDto;
 import com.victor.HelpDesk.entity.Chamado;
 import com.victor.HelpDesk.dto.chamados.ChamadoAtualizarDto;
 import com.victor.HelpDesk.dto.chamados.ChamadoListarDto;
@@ -70,13 +70,13 @@ public class ChamadoController {
     @ApiResponse(responseCode = "200", description = "Lista de chamados retornada com sucesso")
 
     @PostMapping
-    public ResponseEntity<ChamadoCreateDto> create(@Valid @RequestBody ChamadoCreateDto objDto){
+    public ResponseEntity<ChamadoCriarDto> create(@Valid @RequestBody ChamadoCriarDto objDto){
         Chamado obj = service
                 .create(objDto);
 
         URI uri = ServletUriComponentsBuilder.fromCurrentRequest().path("/{id}").buildAndExpand(obj.getId()).toUri();
         return ResponseEntity.created(uri)
-                .body(new ChamadoCreateDto(obj));
+                .body(new ChamadoCriarDto(obj));
 
     }
 
