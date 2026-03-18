@@ -30,7 +30,7 @@ public class DBService {
     private ChamadoRepository chamadoRepository;
  public void instanciaDB(){
      Tecnico tec1 = new Tecnico(null,"Valdir cezar", "453.694.970-44", "admin@gmail.com", encoder.encode("admin"));
-     tec1.addPerfil(Perfil.Admin);
+     tec1.addPerfil(Perfil.ADMIN);
 
      Cliente cli1 =new Cliente(null,"Linus Torvalds", "511.658.920-06","linus@gmail.com", encoder.encode("123"));
 
