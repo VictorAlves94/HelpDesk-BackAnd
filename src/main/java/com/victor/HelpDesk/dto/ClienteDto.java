@@ -50,7 +50,7 @@ public class ClienteDto implements Serializable {
 
     public ClienteDto(){
         super();
-        addPerfil(Perfil.Cliente);
+        addPerfil(Perfil.CLIENTE);
     }
 
     public ClienteDto(Cliente obj) {

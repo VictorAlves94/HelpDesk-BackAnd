@@ -52,7 +52,7 @@ public class TecnicoDto implements Serializable {
 
     public TecnicoDto(){
         super();
-        addPerfil(Perfil.Cliente);
+        addPerfil(Perfil.CLIENTE);
     }
 
     public TecnicoDto(Tecnico obj) {
